@@ -1,0 +1,8 @@
+{
+  "name": "BeatPulse AI Studio",
+  "description": "All-in-one audio-reactive lyric video studio, Gemini AI songwriter, TTS voice generator, real-time WebM video exporter, and YouTube SEO & thumbnail kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
